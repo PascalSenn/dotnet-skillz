@@ -38,6 +38,14 @@ curl -o .claude/skills/<skill-name>/SKILL.md \
   https://raw.githubusercontent.com/davidfowl/dotnet-skillz/main/skills/<skill-name>/SKILL.md
 ```
 
+### skillz (any agent)
+
+With the .NET 10 SDK, [`skillz`](https://www.nuget.org/packages/skillz) installs the skills for your agent in one command, run via `dnx`:
+
+```bash
+dnx skillz add davidfowl/dotnet-skillz
+```
+
 ## Skills-less operation
 
 You can also point your agent directly at a tool's help:
